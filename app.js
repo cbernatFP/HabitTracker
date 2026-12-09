@@ -202,7 +202,9 @@ function targeta(h, dia) {
     const act = h.tipus === 'opcions' ? 'opcio' : 'nota';
     ctrl = `<button class="chk ${ok ? 'on' : ''}" data-act="${act}" data-id="${h.id}" aria-label="${esc(h.nom)}: ${ok ? 'fet, toca per canviar' : 'marcar'}">${ok ? '✓' : ''}</button>`;
   }
-  return `<li class="card ${ok ? 'fet' : ''}">
+  // Tres estats: no fet (gris), a mig fer (comptador amb valor), fet (accent)
+  const estat = !ok ? '' : h.tipus === 'comptador' ? 'mig' : 'fet';
+  return `<li class="card ${estat}">
     <span class="tag" aria-hidden="true">${marca(h)}</span>
     <button class="info" data-act="detall" data-id="${h.id}">
       <span class="nom">${esc(h.nom)}</span><span class="estat">${esc(textValor(h, v))}</span>

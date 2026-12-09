@@ -16,7 +16,8 @@
   --fort: #3D3929;
   --on-accent: #FFFFFF;
   --suau: color-mix(in srgb, var(--fort) 58%, var(--fons));
-  --fet: color-mix(in srgb, var(--accent) 22%, var(--sup));
+  --fet: color-mix(in srgb, var(--accent) 30%, var(--sup));
+  --mig: color-mix(in srgb, var(--accent) 11%, var(--sup));
   --radi: 18px;
   --font: "Nunito", ui-rounded, "SF Pro Rounded", "Segoe UI", Roboto, system-ui, sans-serif;
   color-scheme: light dark;
@@ -31,7 +32,8 @@
     --accent: #D97757;
     --fort: #F2F0E8;
     --on-accent: #FFFFFF;
-    --fet: color-mix(in srgb, var(--accent) 26%, var(--sup));
+    --fet: color-mix(in srgb, var(--accent) 34%, var(--sup));
+    --mig: color-mix(in srgb, var(--accent) 14%, var(--sup));
   }
 }
 :root[data-tema="fosc"] {
@@ -41,7 +43,8 @@
   --accent: #D97757;
   --fort: #F2F0E8;
   --on-accent: #FFFFFF;
-  --fet: color-mix(in srgb, var(--accent) 26%, var(--sup));
+  --fet: color-mix(in srgb, var(--accent) 34%, var(--sup));
+  --mig: color-mix(in srgb, var(--accent) 14%, var(--sup));
   color-scheme: dark;
 }
 :root[data-tema="clar"] { color-scheme: light; }
@@ -117,6 +120,7 @@ button:disabled { cursor: default; opacity: .35; }
   transition: background .15s;
 }
 .card.fet { background: var(--fet); }
+.card.mig { background: var(--mig); }
 .tag {
   flex: none; width: 48px; height: 48px; border-radius: 50%;
   display: grid; place-items: center; font-weight: 800; font-size: .95rem;
@@ -125,10 +129,11 @@ button:disabled { cursor: default; opacity: .35; }
 .tag svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .row .tag svg { width: 22px; height: 22px; }
 .card.fet .tag { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.card.mig .tag { border: 2px solid var(--accent); color: var(--accent); }
 .info { flex: 1; min-width: 0; text-align: left; display: flex; flex-direction: column; padding: 4px 0; }
 .nom { font-weight: 800; font-size: 1.05rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .estat { color: var(--suau); font-size: .9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.card.fet .estat { color: var(--fort); }
+.card.fet .estat, .card.mig .estat { color: var(--fort); }
 .ctrl { flex: none; display: flex; align-items: center; gap: 6px; }
 .chk, .plus {
   width: 46px; height: 46px; border-radius: 50%; border: 2px solid var(--accent);

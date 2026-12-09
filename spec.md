@@ -60,7 +60,10 @@ La capçalera és fixa a dalt i sempre mostra el botó **clar/fosc** i el botó 
   - a l'esquerra, un cercle amb la icona (o el tag, si no en té);
   - al mig, el nom i una línia d'estat ("No fet", "Fet", el número, l'opció triada o la nota);
   - a la dreta, el control del tipus.
-- La targeta d'un hàbit fet es pinta amb el color d'accent.
+- Cada targeta té un de tres colors segons el seu estat:
+    - **no fet**: gris (superfície);
+    - **a mig fer**: comptador amb valor més gran que 0, en un to intermedi d'accent i amb el cercle de la icona contornejat;
+    - **fet**: color d'accent, amb el cercle de la icona ple.
 - Només apareixen els hàbits actius amb data d'inici igual o anterior al dia mostrat.
 
 ### C. Detall d'un hàbit

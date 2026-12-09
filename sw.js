@@ -1,5 +1,5 @@
 // Canvia la versió cada cop que publiquis canvis perquè els mòbils agafin la nova.
-const VERSIO = 'habits-v7';
+const VERSIO = 'habits-v8';
 const FITXERS = ['./', 'index.html', 'style.css', 'app.js', 'manifest.json',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'];
 
